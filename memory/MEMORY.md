@@ -1,4 +1,5 @@
 - [🚨매핑 누락은 소스 페이지 열고](feedback_mapping_from_source_page.md) — 성분으로 카테고리 추측(블루베리빌베리→EYE VITAMIN) 금지, 실제 제품명 사용. 단가도 합계 역산 말고 영수증 숫자
+- [그룹편입=기존상품 불러오기](feedback_group_import_existing_product.md) — 옵션 있는 상품도 옵션별 개별상품으로 분리돼 들어감, 새 멤버 만들지 말 것
 - [🚨영수증은 QuickBooks 포워딩까지](feedback_receipt_forward_to_quickbooks.md) — 장부 기입 다음 Aside 로 finchmart_to@qbodocs.com 전달, PC Express 확인메일로 시작하지 말 것(추정치)
 - [Same-Day 배달가=마진10%](feedback_sameday_price_margin.md) — 코스트코 Same-Day 원가면 +10%(매장가 대비 20%), 매장가면 +20%
 - [🚨식료품은 무조건 Do not substitute](feedback_grocery_no_substitute.md) — PC Express 기본값이 자동대체인 줄이 섞여 있음, 대체품 오면 그대로 오배송. 담은 직후 줄별 대체설정 확인
