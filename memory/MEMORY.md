@@ -1,3 +1,4 @@
+- [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링, 02~06시 휴지. 신규면 사장님 DM만 — Todoist·출고일 판단은 안 함
 - [12/1 배치 진행중](project_batch_20261201_wip.md) — COGS 4건 확보, 🚨팀홀튼 룽고 10개 중복 의심(Amazon 11/27 vs UberEats 11/28)·안톤버그 1개 잉여, 박수호·하승연은 캘거리로 이미 출고
 - [🚨송장 대상=포장 완료 수취인](feedback_shipment_basis_packed_recipients.md) — `수취인별 주문` 체크 기준, `사야할 제품들`(구매완료) 아님. 네이버 변심취소가 잦아 포장까지 묶어둠
 - [🚨매핑 누락은 소스 페이지 열고](feedback_mapping_from_source_page.md) — 성분으로 카테고리 추측(블루베리빌베리→EYE VITAMIN) 금지, 실제 제품명 사용. 단가도 합계 역산 말고 영수증 숫자
