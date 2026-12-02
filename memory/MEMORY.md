@@ -1,10 +1,11 @@
-- [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링, 02~06시 휴지. 신규면 사장님 DM만 — Todoist·출고일 판단은 안 함
+- [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링. 신규면 네이버 발주확인+Todoist 기입(미완료 부모 한 쌍일 때만)+사장님 DM — 출고일 판단·발송처리는 안 함
 - [12/1 배치 진행중](project_batch_20261201_wip.md) — COGS 4건 확보, 🚨팀홀튼 룽고 10개 중복 의심(Amazon 11/27 vs UberEats 11/28)·안톤버그 1개 잉여, 박수호·하승연은 캘거리로 이미 출고
 - [🚨송장 대상=포장 완료 수취인](feedback_shipment_basis_packed_recipients.md) — `수취인별 주문` 체크 기준, `사야할 제품들`(구매완료) 아님. 네이버 변심취소가 잦아 포장까지 묶어둠
 - [🚨매핑 누락은 소스 페이지 열고](feedback_mapping_from_source_page.md) — 성분으로 카테고리 추측(블루베리빌베리→EYE VITAMIN) 금지, 실제 제품명 사용. 단가도 합계 역산 말고 영수증 숫자
 - [그룹편입=기존상품 불러오기](feedback_group_import_existing_product.md) — 옵션 있는 상품도 옵션별 개별상품으로 분리돼 들어감, 새 멤버 만들지 말 것
 - [🚨영수증은 QuickBooks 포워딩까지](feedback_receipt_forward_to_quickbooks.md) — 장부 기입 다음 Aside 로 finchmart_to@qbodocs.com 전달, PC Express 확인메일로 시작하지 말 것(추정치)
 - [Same-Day 배달가=마진10%](feedback_sameday_price_margin.md) — 코스트코 Same-Day 원가면 +10%(매장가 대비 20%), 매장가면 +20%
+- [🚨장바구니는 Todoist 목록에서 뽑는다](feedback_shopping_cart_from_todoist_list.md) — 사장님은 대충 말한다("등등"=나머지도 챙겨라), 메시지에 적힌 것만 담으면 빠진다(12/2 조은 오레오). 최소금액보다 목록 전체가 먼저
 - [🚨식료품은 무조건 Do not substitute](feedback_grocery_no_substitute.md) — PC Express 기본값이 자동대체인 줄이 섞여 있음, 대체품 오면 그대로 오배송. 담은 직후 줄별 대체설정 확인
 - [🚨월마트 조회는 무조건 Aside](feedback_walmart_lookup_via_aside.md) — 상품페이지는 curl_cffi 로 열리지만 내 검색 파싱이 false negative(리츠 퍼지커버드를 "없다"고 단정), "없다" 판정을 내 검색만으로 내리지 말 것
 - [🚨사진↔상품 눈으로 대조](feedback_verify_photo_mapping.md) — 업로드 순서 추측 금지(2026-11-24 굿즈 4종 사진 뒤바뀜+콜드컵 가격라벨 노출), 컨택트시트 Read + buyer_pages.png 직접 열어 확인

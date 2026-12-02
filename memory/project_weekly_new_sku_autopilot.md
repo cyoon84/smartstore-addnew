@@ -29,3 +29,5 @@ metadata:
 - 기존 `/source-launch`(§14, `smartstore-investigate-new-item` 크롤 결과 소비) 와는 다른 흐름 — 이건 자체 발굴부터 무인으로 끝까지 간다는 점이 다름. `farmer`·`market-researcher`·`listing-writer`·`bulk-excel-verifier` 에이전트를 그대로 재사용.
 
 [[project_source_launch_batch]] · [[feedback_domestic_price_check]] · [[feedback_bulk_upload_excel]]
+
+**🎄 2026-12-01 추가:** 연말 한정처럼 보이는 SKU(크리스마스·홀리데이·윈터·시즌 맛/디자인·선물 틴·어드벤트)는 등록 직후 Aside 가 스토어 전시 카테고리 "연말 한정상품 ❄️🎄🎅"에 무조건 추가(기존 카테고리 유지). 스케줄 SKILL.md §6 에 반영.
