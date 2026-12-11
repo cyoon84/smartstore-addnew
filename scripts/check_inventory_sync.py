@@ -28,6 +28,9 @@ LOT_REF = re.compile(r"재고(?:관리)?\s*(\d{1,4})\s*행")
 # 🔑 같은 "재고 N행" 표현이 두 가지로 쓰인다. 이걸 안 가르면 오탐이 5/7 로 나온다(2026-12-10 실측).
 #   ① 등록 — "전량 재고 126행 신설", "남는 1개는 재고 131행", "미도착으로 등록" → 쓴 게 아니다
 #   ② 소비 — "한관희 … (재고 153행 ₩17,758)" → COGS 로 나갔으니 판매수량이 올라야 한다
+# 메모가 "이 로트는 안 나간다" 고 못박는 표현 — 정산 md 의 로트 번호보다 이쪽을 믿는다.
+KEEP_AS_STOCK = re.compile(r"재고로\s*남는다|먼저\s*나가고|선입선출로[^.]*먼저|건드리지\s*않")
+
 REGISTER_CUE = re.compile(r"신설|등록|남는|남은|되돌|선례|미도착|전환|잔여|개는|개를|무료취득|실지출|→\s*\*{0,2}재고|차감도\s*없|차감\s*안|건드리지\s*않")
 # 재고 전환 대기 표현 — 다른 배치 수요를 안 세서 잉여로 잘못 보는 경우가 있다
 PENDING = re.compile(r"재고\s*전환\s*대상|수취인\s*미정|잉여")
@@ -113,6 +116,7 @@ def main(argv: list[str]) -> int:
     #    그래서 **출고일 단위**로 본다 — 정산_2026-12-08.md 가 그 로트를 썼으면
     #    메모에 그 날짜(2026-12-08 또는 12/8)가 있어야 한다.
     bad = []
+    keep = []
     for r, files in sorted(refs.items()):
         row = inv.get(r)
         if not row:
@@ -131,6 +135,13 @@ def main(argv: list[str]) -> int:
                 continue
             if who and who in row["메모"]:
                 continue
+            # 🚨 메모가 "이 로트는 재고로 남는다 / 다른 로트가 먼저 나간다" 고 말하면 차감 대상이 아니다.
+            #    정산 md 가 로트 번호를 잘못 적는 일이 있어서(2026-12-08 한관희 파라다이스: 153행으로
+            #    적었으나 실제는 113행), 그 오기를 그대로 믿고 차감하면 같은 물건을 두 번 뺀다.
+            #    실제로 2026-12-10 에 그렇게 해서 집에 있던 재고 1개가 시트에서 사라졌다.
+            if KEEP_AS_STOCK.search(row["메모"]):
+                keep.append((r, row, base, who))
+                continue
             missing.append(f"{base}" + (f" ({who})" if who else ""))
         if missing:
             bad.append((r, row, missing))
@@ -144,6 +155,14 @@ def main(argv: list[str]) -> int:
             print(f"        메모에 없는 출고일: {', '.join(files)}")
     else:
         print("✅ 차감 누락 의심 없음")
+
+    if keep:
+        print("\n🔎 정산 md 와 로트 메모가 어긋난다 — 차감하지 말고 어느 로트가 맞는지 먼저 볼 것")
+        for r, row, base, who in keep:
+            left = (row["사입"] or 0) - (row["판매"] or 0)
+            print(f"  {r}행 | {row['상품명'][:40]} | 잔여 {left} @₩{row['단가']:,}")
+            print(f"        {base} 가 이 로트를 썼다고 적었지만, 메모는 재고로 남는다고 한다"
+                  + (f" (수취인 {who})" if who else ""))
 
     # ② 현재고 칸이 수식이 아니라 숫자 — 사람이 박아둔 옛 실사값일 수 있다(§19)
     hard = [(r, row) for r, row in inv.items()
