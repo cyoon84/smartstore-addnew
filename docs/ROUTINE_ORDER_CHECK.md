@@ -10,7 +10,9 @@
 
 **발송처리·취소·송장입력은 여전히 절대 하지 않는다.**
 
-- 프로젝트 폴더: `/Volumes/External/claude/smartstore-addnew`
+- **루틴 작업 폴더: `/Volumes/External/claude/order-watch`** (2026-12-11 분리 — 토큰 절감.
+  이 문서와 `output/` 은 거기 심볼릭 링크로 걸려 있어 같은 파일이다. 규칙을 고칠 땐 여기 원본을 고친다.)
+- 이 문서가 사는 프로젝트 폴더: `/Volumes/External/claude/smartstore-addnew`
 - 상태 파일: `output/order_watch/seen_orders.json` (없으면 처음 실행으로 보고 새로 만든다)
 - 네이버 엑셀 암호: `1111` · 크로켓 엑셀은 암호 없음
 
