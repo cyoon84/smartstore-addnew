@@ -16,7 +16,9 @@ metadata:
 4. **Slack `#new-item`에 다이제스트** — 오늘 배운 것 + 우리에게 적용할 구체 개선안 2~3개.
 5. 저위험·명백 개선은 LEARNED_RULES/메모리에 바로 반영 제안(큰 변경은 사장님 확인 후).
 
-**구현:** 기존 데일리 자동화(SEO 리프레시 launchd 17:00, [[project_seo_refresh_automation]])와 동일하게 **launchd 저녁 잡**으로 헤드리스 실행. 첫 학습 소스: [tokki-ai.com/blog](https://tokki-ai.com/blog) (6편 정독 완료 → §17-1 체류시간 설계 5요소 도출).
+**🔄 2026-12-11 변경 — 주 1회 앱 스케줄 작업으로 전환:** launchd 데일리 잡(`com.finchmart.smartstore-study`)은 CLI OAuth 만료로 11/18~12/11 24일간 매일 인증 실패(스크립트의 인증만료 감지 grep 이 `Failed to authenticate` 문구를 못 잡아 Slack 경보도 안 감). 사장님 지시로 앱 scheduled-task **`weekly-smartstore-study`(매주 일요일 21:00, 지난 7일치 글 대상)** 로 바꾸고 launchd plist 는 `.disabled` 로 해제.
+
+**(구) 구현:** 기존 데일리 자동화(SEO 리프레시 launchd 17:00, [[project_seo_refresh_automation]])와 동일하게 **launchd 저녁 잡**으로 헤드리스 실행. 첫 학습 소스: [tokki-ai.com/blog](https://tokki-ai.com/blog) (6편 정독 완료 → §17-1 체류시간 설계 5요소 도출).
 
 **연관:** [[feedback_detail_styled_deco_template]] · [[feedback_senior_copywriting_mindset]] · LEARNED_RULES §17-1.
 

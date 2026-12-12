@@ -135,7 +135,7 @@
 - [SNS MZ 라인업](project_sns_mz_croket_style.md) — croket 스타일, build_sns_mz.py
 - [로컬변경 즉시적용](feedback_apply_without_asking.md) — 확인 없이 적용, 외부전송만 예외
 - [서브에이전트 환경분리](feedback_subagent_env_split.md) — 데스크톱 전용, Cowork엔 미적용
-- [SEO 리프레시 자동화](project_seo_refresh_automation.md) — 매일17:00 launchd
+- [SEO 리프레시 자동화](project_seo_refresh_automation.md) — 🔄12/11부터 weekly-seo-refresh-aside(수 14:00), Aside가 상품명·태그·상세 실제 적용, before.json 원복백업
 - [모바일 output 동기화](project_mobile_output_sync.md) — 매일23:30, no-clobber
 - [서브에이전트 개요](project_agents_overview.md) — 5종 역할+커맨드
 - [소싱배치 등록](project_source_launch_batch.md) — /source-launch, 매장수기반 가격
@@ -197,5 +197,5 @@
 - [브랜드국≠제조국](feedback_brand_country_vs_made_in.md) — MADE IN 라벨로 확정
 - [일괄수정 엑셀](feedback_naver_bulk_edit_excel.md) — 컬럼삭제 금지, 값만 비우기
 - [일괄등록 엑셀](feedback_bulk_upload_excel.md) — 5번째 산출물, build_bulk_excel.py
-- [매일 스마트스토어 스터디](project_daily_smartstore_study.md) — 저녁 SEO/정책 검색→다이제스트
+- [주간 스마트스토어 스터디](project_daily_smartstore_study.md) — 🔄12/11부터 앱 스케줄작업 weekly-smartstore-study(일 21:00), launchd 데일리는 해제
 - [매장가+20%마진 근거](feedback_store_price_margin_rationale.md) — 배달대행 마크업보다 낮음, 정당

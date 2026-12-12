@@ -32,3 +32,7 @@ metadata:
 - 새 상품 리스트는 `guide/Product_YYYYMMDD_HHMMSS.csv`(한국시간)로 갱신 — **판매중 ≥ 50 인 '전체 목록' 중 파일명 사전순 최신**을 채택(2026-05-31 가드: 수정한 몇 개만 담긴 부분 export가 더 늦게 올라와도 seo_pick이 거기에 안 속음).
 
 **Why:** 등록 후 방치된 상품명이 SEO 미달이면 노출 손해. 매일 2개씩 점진 개선. 관련 [[feedback_naver_title_seo_guide]], [[feedback_subagent_env_split]](서브에이전트=Claude Code 전용), [[feedback_slack_delivery]].
+
+**🔄 2026-12-11 변경 — 주간 + Aside 실제 적용:** launchd 데일리 잡(`com.finchmart.seo-refresh`)은 CLI OAuth 만료로 11/18~12/11 매일 실패해서 `.disabled` 로 해제했다. 사장님 지시("가이드만 주지 말고 aside 한테 실제로 바꾸라 해")로 앱 스케줄 작업 **`weekly-seo-refresh-aside`(매주 수요일 14:00, 2개)** 로 전환.
+흐름: seo_pick → seo-auditor → **Aside 1차(현재 상품명·태그·상세 덤프 = `output/seo_refresh/<날짜>/<번호>_before.json`, 원복용 백업)** → 메인 재작성(기존 이미지 URL 재사용, 금칙어·이모지 자가검사) → **Aside 2차(상품명·태그·상세만 실제 저장, `_applied.json`)** → 메인 검산 → Slack. 가격·옵션·배송·카테고리·이미지는 안 건드림.
+14:00 을 고른 이유: 주문이 몰리는 17:00~11:00 을 피해 주문감시 루틴(Aside)과 브라우저가 덜 겹치게.
