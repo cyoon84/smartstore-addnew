@@ -50,7 +50,7 @@ argument-hint: [선택: 개수 N (기본 2), sample M (기본 12)]
 6. **🆕 Aside 2차 — 실제 적용**
    `aside exec --permission full-access --json --timeout 45m "<프롬프트>"`. 프롬프트에 넣을 것:
    - `docs/ASIDE_PLAYBOOK.md` §9·§9-1 그대로 따를 것
-   - 상품마다 `<상품번호>_after.json` 을 읽고 `apply_*` 가 true 인 것만 바꿀 것: 상품명 / 태그(검색설정, 자동완성 정확일치만 — 안 되는 태그는 건너뛰고 기록) / 상세(에디터 유형 유지, HTML 작성 textarea 를 `<slug>_seo_detail.html` 전문으로 교체)
+   - 상품마다 `<상품번호>_after.json` 을 읽고 `apply_*` 가 true 인 것만 바꿀 것: 상품명 / 태그(검색설정, 자동완성 정확일치만 — 안 되는 태그는 건너뛰고 기록) / 상세(🚨 **에디터 유형을 'HTML 작성'(editorType NONE)으로 바꾼 뒤** textarea 에 `<slug>_seo_detail.html` 전문을 그대로 넣는다. 스마트에디터ONE 의 'HTML 변환' 으로 넣으면 inline style 이 빠져 피치 프레임·말풍선 라벨 디자인이 사라진다 — 2026-12-11 너즈 그룹에서 실제로 빠져서 재작업. 저장 후 `/api/products/detail-contents/{originNo}` 에 `style=` 가 남아 있는지 확인)
    - **그 외 설정(가격·옵션·배송·카테고리·브랜드·이미지·판매기간)은 절대 건드리지 말 것.** 저장 전 이 값들이 `_before.json` 과 같은지 확인.
    - 저장 → "상품수정이 완료되었습니다" 확인 → 구매자 페이지(`https://smartstore.naver.com/finchmart_ca/products/<번호>`)에서 상품명·상세 첫 화면 확인
    - 결과를 `output/seo_refresh/<YYYYMMDD>/<상품번호>_applied.json`(`{applied_title, applied_tags[], skipped_tags[], detail_replaced, saved, buyer_page_ok, note}`) 에 쓸 것
