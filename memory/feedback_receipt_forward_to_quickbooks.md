@@ -27,5 +27,6 @@ forwarding시켜."* QuickBooks Receipts 탭은 이메일 인입만 받는데, Gm
 **🚨 PC Express(RCSS·No Frills·Loblaws)는 "주문 확인메일" 로 이 절차를 시작하지 않는다.**
 확인메일은 `Estimated total` 이라 품목·금액이 바뀔 수 있다 — **실영수증이 온 뒤에** 1~5 를 돌린다
 (§20-17, 2026-11-22 링클릴리저 90ml 누락 건).
+**🔑 예외(2026-12-14 사장님):** 품절·대체가 없으면(피킹 메일 "everything on your list" + 대체·제거 표시 없음 + 최종금액=Estimated total) **첫 확인메일이 사실상 영수증** — 실영수증 기다리지 말고 그걸 바로 포워딩한다.
 
 관련: §20-1 · §20-3 (docs/LEARNED_RULES.md) · [[project_bookkeeper_expense_tracker]]
