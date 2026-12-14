@@ -1,5 +1,6 @@
 - [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링. 신규면 네이버 발주확인+Todoist 기입(미완료 부모 한 쌍일 때만)+사장님 DM — 출고일 판단·발송처리는 안 함
 - [🚨Todoist 넣기 전 기존 자식 조회](feedback_todoist_check_existing_before_add.md) — 주문감시 루틴이 이미 넣어둔 걸 모르고 중복 생성하면 내가 만든 쪽만 끄게 된다(12/8 나윤봉), 한 건 고칠 때 같은 부모 다른 자식도 전부 훑기
+- [🚨네스프레소 로트는 산 수량 전부](feedback_nespresso_lot_register_full_qty.md) — 정산 COGS 만 넣고 재고 행 안 만들면 영원히 "재고 0"(10/29~11/26 볼드·NOLA 5건 누락), 출고에 쓸 만큼만 적지 말 것 · `scripts/nespresso_lot_check.py` 로 대조
 - [🚨구매목록 전 출처 3곳 확인](feedback_purchase_list_verify_sources.md) — 재고엑셀+장부COGS+미반영영수증, 금액역산·"매출목록에 없음"으로 재고 판정 금지(시트 미차감≠실재고), 부분재고는 구매수량으로 줄 수정
 - [12/15 배치 진행중](project_batch_20261215_wip.md) — 구매 2건 배송감시 작업 가동(RCSS+코스트코 UberEats), 🔴한미 오피셜 확정반영 3건·A17 쇼츠·Notion·Slack DM 미완료, 팀홀튼 퀘벡머그만 미구매
 - [12/8 배치 진행중](project_batch_20261208_wip.md) — 네이버 22명(1차17+2차5) 발송처리 완료, 임혜주 교환송장 6080091178051 은 교환관리에서 입력, 안톤버그 7개 영수증·남소라 환불액 대기
