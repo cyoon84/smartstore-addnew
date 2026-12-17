@@ -1,3 +1,4 @@
+- [🚨스케줄 작업은 가벼운 폴더에서](feedback_routine_token_hygiene.md) — 이 폴더는 LEARNED_RULES 433KB 자동임포트로 턴당 15만 토큰, 폴러는 profit-expense-tracker 로·1회성 감시는 끝나면 끄기
 - [🚨기프트카드 결제는 잔액 파일도 같이](feedback_giftcard_balance_update_with_ledger.md) — 장부만 적고 잔액 안 고쳐 10건 연속 누락(11/23~12/14), 12/08 에 카드가 0 이 된 줄도 몰랐다 · factor 는 충전처마다(코스트코 0.7999 / Uber 앱 15% 0.85) · add_expense.py 가드
 - [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링. 신규면 네이버 발주확인+Todoist 기입(미완료 부모 한 쌍일 때만)+사장님 DM — 출고일 판단·발송처리는 안 함
 - [🚨Todoist 넣기 전 기존 자식 조회](feedback_todoist_check_existing_before_add.md) — 주문감시 루틴이 이미 넣어둔 걸 모르고 중복 생성하면 내가 만든 쪽만 끄게 된다(12/8 나윤봉), 한 건 고칠 때 같은 부모 다른 자식도 전부 훑기

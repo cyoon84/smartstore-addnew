@@ -113,6 +113,16 @@ def main():
         if not a.quiet:
             print("미반영 영수증 없음 (장부 COGS 전부 정산 반영/처리 완료)")
         return
+    if a.quiet:
+        # 훅용 짧은 요약 (2026-12-17): 전체 목록을 매 턴 컨텍스트에 넣으면 56KB 씩 쌓였다.
+        # 최근 14일분만 한 줄씩, 나머지는 개수만. 상세는 --quiet 없이 직접 실행.
+        cut = (datetime.date.today() - datetime.timedelta(days=14)).isoformat()
+        recent = [r for r in pend if r["date"] >= cut]
+        print(f"⚠️ 정산 미반영 영수증 {len(pend)}건 (최근 14일 {len(recent)}건, 그 이전 {len(pend)-len(recent)}건)"
+              " — 상세: python3 scripts/pending_receipts.py")
+        for r in recent[-15:]:
+            print(f"  · {r['date']} | {r['merchant'][:40]} | ${r['total']} → {r['batch_guess']}")
+        return
     print(f"⚠️ 정산 미반영 영수증 {len(pend)}건 — 북키퍼 장부(COGS)에는 있는데 정산에 안 들어감")
     for r in pend:
         print(f"  · {r['date']} | {r['merchant']} | ${r['total']} → 출고일 후보 {r['batch_guess']}")
