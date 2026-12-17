@@ -4,6 +4,7 @@
 - [🚨Todoist 넣기 전 기존 자식 조회](feedback_todoist_check_existing_before_add.md) — 주문감시 루틴이 이미 넣어둔 걸 모르고 중복 생성하면 내가 만든 쪽만 끄게 된다(12/8 나윤봉), 한 건 고칠 때 같은 부모 다른 자식도 전부 훑기
 - [🚨네스프레소 로트는 산 수량 전부](feedback_nespresso_lot_register_full_qty.md) — 정산 COGS 만 넣고 재고 행 안 만들면 영원히 "재고 0"(10/29~11/26 볼드·NOLA 5건 누락), 출고에 쓸 만큼만 적지 말 것 · `scripts/nespresso_lot_check.py` 로 대조
 - [🚨구매목록 전 출처 3곳 확인](feedback_purchase_list_verify_sources.md) — 재고엑셀+장부COGS+미반영영수증, 금액역산·"매출목록에 없음"으로 재고 판정 금지(시트 미차감≠실재고), 부분재고는 구매수량으로 줄 수정
+- [12/18 배치 진행중](project_batch_20261218_wip.md) — 출고대상은 `수취인별 주문` 체크 기준 김미정·지민정 2명(사장님은 3건이라 하심, 세 번째 확인 필요), 캘거리 3명 제외, 남은구매 4건
 - [12/15 배치 진행중](project_batch_20261215_wip.md) — 구매 2건 배송감시 작업 가동(RCSS+코스트코 UberEats), 🔴한미 오피셜 확정반영 3건·A17 쇼츠·Notion·Slack DM 미완료, 팀홀튼 퀘벡머그만 미구매
 - [12/8 배치 진행중](project_batch_20261208_wip.md) — 네이버 22명(1차17+2차5) 발송처리 완료, 임혜주 교환송장 6080091178051 은 교환관리에서 입력, 안톤버그 7개 영수증·남소라 환불액 대기
 - [12/1 배치 진행중](project_batch_20261201_wip.md) — COGS 4건 확보, 🚨팀홀튼 룽고 10개 중복 의심(Amazon 11/27 vs UberEats 11/28)·안톤버그 1개 잉여, 박수호·하승연은 캘거리로 이미 출고
@@ -31,6 +32,7 @@
 - [리스테린 프레시버스트 288매](project_listerine_freshburst_wip.md) — 산출물 완료·검증 PASS, 남은 건 등록화면(태그10개·브랜드카탈로그·기타속성)
 - [한미보관 네스프레소 재고(one-off)](project_oneoff_hanmi_nespresso_stock_20260904.md) — 9/4 실사 23슬리브, 정본통합 보류. 7종 단가 확정(구매일 미확인분은 FX 잠정)
 - [🎯한국체류 목표 ₩500,000](project_korea_trip_goal_20260828.md) — 8/28~9/15 마감, 최종 ₩826,657(165.3%)
+- [한미 2차·3차는 번호 이어서](feedback_hanmi_row_number_continue.md) — A열 번호 1부터 다시 시작 금지, convert.py 가 그 날짜 기존 파일 최대값+1 자동 적용·출력도 _2차로 분기
 - [한미 신고 내용 같으면 한 줄](feedback_hanmi_merge_same_declaration.md) — 상품번호 달라도 HS·영문명·브랜드·단가 같으면 수량 합산, 단 포장 체크리스트는 원본대로 갈라서
 - [한미 선언수량=실물 낱개수](feedback_hanmi_declared_qty_pack.md) — product-mapping 팩수량 열, 우리가 묶은 세트만 2 / 공장 묶음(세라비)은 1, 이름에 2개입 있다고 일괄 채우기 금지
 - [🚨한미 HS 음식=210690](feedback_hanmi_hs_code_food_210690.md) — 기존 21 폐기, 9/1 출고분부터. 매핑 211건 변경완료
