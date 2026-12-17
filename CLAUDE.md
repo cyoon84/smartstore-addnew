@@ -31,7 +31,7 @@ URL 크롤 → 추출 → 가격 산정 → 렌더 파이프라인은 **`product
 필요 항목: 사진/URL, 제품 원가, HST 적용여부, 배송비, 남기고 싶은 마진(% 또는 $), 모드(single/group).
 
 폰에서 빠른 입력(dispatch)은 한 줄/블록 형식 둘 다 지원 — 빠진 항목만 묻고 모드 누락은
-single 기본. 형식은 @docs/LEARNED_RULES.md §0-B, @memory/feedback_dispatch_template.md 참고.
+single 기본. 형식은 `docs/LEARNED_RULES.md` §0-B(`python3 scripts/rules.py 0-B`), @memory/feedback_dispatch_template.md 참고.
 
 **실행 엔진 플래그 (dispatch·일반 메시지 공통):** 입력에 **`엔진: agents`** (블록) 또는 끝에
 **`/ agents`**·**`에이전트`** 토큰(한 줄)이 있으면 **서브에이전트 모델**로 실행한다 — 그때는
@@ -138,7 +138,7 @@ single 기본. 형식은 @docs/LEARNED_RULES.md §0-B, @memory/feedback_dispatch
 ## 8. 네이버 태그 (10개)
 
 (1) 차단 패턴(카테고리·브랜드·판매처명 단독) 거름 → (2) 검색량 검증된 키워드로 채움 →
-(3) 직구 표현은 "직수입" 통일. 통과/거부 누적 사전은 @docs/LEARNED_RULES.md §10.
+(3) 직구 표현은 "직수입" 통일. 통과/거부 누적 사전은 `docs/LEARNED_RULES.md` §10 + `memory/reference_naver_tag_dictionary.md` (태그 작성 때만 Read).
 적용 불확실한 후보는 12~15개 넉넉히 제시하고 사용자가 입력 화면에서 확정.
 
 ## 9. 데이터 진실성
@@ -149,9 +149,13 @@ single 기본. 형식은 @docs/LEARNED_RULES.md §0-B, @memory/feedback_dispatch
 
 ---
 
-## 학습 규칙 (전체) — 새 규칙 생기면 여기 + LEARNED_RULES 둘 다 갱신
+## 학습 규칙 — 핵심본만 자동 로드, 전체본은 섹션별로 찾아 읽기 (2026-12-17)
 
-@docs/LEARNED_RULES.md
+전체본 `docs/LEARNED_RULES.md`(433KB)는 더 이상 자동 임포트하지 않는다(턴마다 약 15만 토큰).
+아래 핵심본의 **"작업별 필독 섹션"** 표를 보고, 작업 전에 `python3 scripts/rules.py <섹션>` 으로 꺼내 읽는다.
+새 규칙은 전체본에 쓰고, 모든 작업에 걸리는 규칙이면 핵심본에도 한 줄 추가한다.
+
+@docs/RULES_CORE.md
 
 ## 메모리 인덱스
 
