@@ -1,3 +1,4 @@
+- [🚨기프트카드 결제는 잔액 파일도 같이](feedback_giftcard_balance_update_with_ledger.md) — 장부만 적고 잔액 안 고쳐 10건 연속 누락(11/23~12/14), 12/08 에 카드가 0 이 된 줄도 몰랐다 · factor 는 충전처마다(코스트코 0.7999 / Uber 앱 15% 0.85) · add_expense.py 가드
 - [🔁신규 주문 감시 루틴](project_order_watch_routine.md) — Aside 로 네이버+크로켓 30분(07~22:30)/1시간(23~01시) 폴링. 신규면 네이버 발주확인+Todoist 기입(미완료 부모 한 쌍일 때만)+사장님 DM — 출고일 판단·발송처리는 안 함
 - [🚨Todoist 넣기 전 기존 자식 조회](feedback_todoist_check_existing_before_add.md) — 주문감시 루틴이 이미 넣어둔 걸 모르고 중복 생성하면 내가 만든 쪽만 끄게 된다(12/8 나윤봉), 한 건 고칠 때 같은 부모 다른 자식도 전부 훑기
 - [🚨네스프레소 로트는 산 수량 전부](feedback_nespresso_lot_register_full_qty.md) — 정산 COGS 만 넣고 재고 행 안 만들면 영원히 "재고 0"(10/29~11/26 볼드·NOLA 5건 누락), 출고에 쓸 만큼만 적지 말 것 · `scripts/nespresso_lot_check.py` 로 대조
