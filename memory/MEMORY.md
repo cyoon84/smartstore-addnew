@@ -19,6 +19,7 @@
 - [🚨사진↔상품 눈으로 대조](feedback_verify_photo_mapping.md) — 업로드 순서 추측 금지(2026-11-24 굿즈 4종 사진 뒤바뀜+콜드컵 가격라벨 노출), 컨택트시트 Read + buyer_pages.png 직접 열어 확인
 - [🆕다우니 링클릴리저 매입처 표기](reference_downy_wrinkle_releaser_skus.md) — Light Fresh Scent·Fabric Spray·Wrinkle Releaser 전부 크리스프린넨 같은 물건(용량만 대조), PC Express 주문확인 메일은 추정치라 실영수증 재대조 필수
 - [🚨11/20 배치 — 이정현 배송지 변경](project_batch_20261120_wip.md) — 한미 변환 때 업로드용 엑셀 주소 교체 + 파이널체크에서 주소도 대조, COGS ₩141,160·남은구매 5건
+- [🚨상세 여백·제목은 모바일 기준](feedback_detail_mobile_padding_standard.md) — 네이버는 미디어쿼리 불가, 패딩 3겹 96px 라 375px 에서 한 줄 7자로 끊겼다(12/17 Twigz) · 좌우 합계 44px·h1 27px · 올리기 전 375px 로 띄워 눈으로 확인
 - [🚨그룹 축 "없다"는 보고 믿지 말 것](feedback_group_axis_verify_yourself.md) — 기타과자(50022739)는 `맛 x 용량 x 수량` 축이 있는데 Aside 가 "용량x수량 하나뿐" 이라고 해서 단일+옵션으로 등록(12/17 Twigz), 등록 탭 말고 '그룹 전환 추천' Step1 안내문에만 보이는 축이 있다 · 재등록 불필요
 - [🚨그룹 멤버 대표사진=옵션별 단독컷](feedback_group_member_photo_per_option.md) — 130g 3멤버가 같은 3종 단체컷 공유(12/17 Twigz), 맛별 컷은 기존 상품 추가이미지에 이미 있었다 · 다른 용량 봉지로 대체 금지 · 상세는 전 멤버 공통 1장
 - [🆕리스팅→Aside 등록 핸드오프](feedback_aside_registration_handoff.md) — 메인은 카피·로컬이미지·엑셀·Codex QA까지, 네이버 등록+내가 못 여는 조회(셀러센터·스토어페이지·봇차단 사이트)는 전부 aside exec 로 (2026-11-17)
